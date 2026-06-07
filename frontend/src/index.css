@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+  --font-mono: var(--font-mono);
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-fg: var(--color-fg);
+  --color-fg-muted: var(--color-fg-muted);
+  --color-border: var(--color-border);
+  --color-primary: var(--color-primary);
+  --color-primary-fg: var(--color-primary-fg);
+  --color-ring: var(--color-ring);
+  --color-danger: var(--color-danger);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --text-xs: 0.64rem;
+  --text-sm: 0.8rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.563rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-4xl: 3.052rem;
+  --radius-button: 16px;
+  --radius-card: 24px;
+  --radius-input: 14px;
+}
+
+/* Generated for photo album — Calm consumer. Do not edit by hand. */
+:root {
+  color-scheme: light;
+  --color-bg: oklch(0.985 0.0042 150);
+  --color-surface: oklch(1 0 150);
+  --color-fg: oklch(0.22 0.0042 150);
+  --color-fg-muted: oklch(0.46 0.0085 150);
+  --color-border: oklch(0.86 0.0085 150);
+  --color-primary: oklch(0.54 0.107 184);
+  --color-primary-fg: oklch(0.99 0.02 184);
+  --color-ring: oklch(0.54 0.107 184);
+  --color-danger: oklch(0.62 0.1505 25);
+  --color-success: oklch(0.54 0.107 150);
+  --color-warning: oklch(0.62 0.1411 75);
+  --chart-1: oklch(0.65 0.15 184);
+  --chart-2: oklch(0.6 0.15 321.51);
+  --chart-3: oklch(0.65 0.15 99.02);
+  --chart-4: oklch(0.6 0.15 236.52);
+  --chart-5: oklch(0.65 0.15 14.03);
+  --chart-6: oklch(0.6 0.15 151.54);
+  --radius-button: 16px;
+  --radius-card: 24px;
+  --radius-input: 14px;
+  --motion-fast: 140ms;
+  --motion-base: 220ms;
+  --motion-slow: 360ms;
+  --ease-standard: cubic-bezier(.2,.8,.2,1);
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-heading: Inter, var(--font-sans);
+  --font-mono: JetBrains Mono, ui-monospace, monospace;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: oklch(0.16 0.01 150);
+  --color-surface: oklch(0.21 0.012 150);
+  --color-fg: oklch(0.96 0.0056 150);
+  --color-fg-muted: oklch(0.78 0.0099 150);
+  --color-border: oklch(0.3 0.012 150);
+  --color-primary: oklch(0.62 0.1223 184);
+  --color-primary-fg: oklch(0.99 0.02 184);
+  --color-ring: oklch(0.62 0.1223 184);
+  --color-danger: oklch(0.7 0.1505 25);
+  --color-success: oklch(0.62 0.1223 150);
+  --color-warning: oklch(0.7 0.1411 75);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

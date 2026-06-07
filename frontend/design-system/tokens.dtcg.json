@@ -1,0 +1,151 @@
+{
+  "$description": "Design system for photo album (Calm consumer)",
+  "color": {
+    "light": {
+      "bg": {
+        "$type": "color",
+        "$value": "oklch(0.985 0.0042 150)"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "oklch(1 0 150)"
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "oklch(0.22 0.0042 150)"
+      },
+      "fgMuted": {
+        "$type": "color",
+        "$value": "oklch(0.46 0.0085 150)"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "oklch(0.86 0.0085 150)"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "oklch(0.54 0.107 184)"
+      },
+      "primaryFg": {
+        "$type": "color",
+        "$value": "oklch(0.99 0.02 184)"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "oklch(0.54 0.107 184)"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "oklch(0.62 0.1505 25)"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "oklch(0.54 0.107 150)"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "oklch(0.62 0.1411 75)"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$type": "color",
+        "$value": "oklch(0.16 0.01 150)"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "oklch(0.21 0.012 150)"
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "oklch(0.96 0.0056 150)"
+      },
+      "fgMuted": {
+        "$type": "color",
+        "$value": "oklch(0.78 0.0099 150)"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "oklch(0.3 0.012 150)"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "oklch(0.62 0.1223 184)"
+      },
+      "primaryFg": {
+        "$type": "color",
+        "$value": "oklch(0.99 0.02 184)"
+      },
+      "ring": {
+        "$type": "color",
+        "$value": "oklch(0.62 0.1223 184)"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "oklch(0.7 0.1505 25)"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "oklch(0.62 0.1223 150)"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "oklch(0.7 0.1411 75)"
+      }
+    },
+    "chart": {
+      "1": {
+        "$type": "color",
+        "$value": "oklch(0.65 0.15 184)"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "oklch(0.6 0.15 321.51)"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "oklch(0.65 0.15 99.02)"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "oklch(0.6 0.15 236.52)"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "oklch(0.65 0.15 14.03)"
+      },
+      "6": {
+        "$type": "color",
+        "$value": "oklch(0.6 0.15 151.54)"
+      }
+    }
+  },
+  "radius": {
+    "button": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "input": {
+      "$type": "dimension",
+      "$value": "14px"
+    }
+  },
+  "motion": {
+    "fast": {
+      "$type": "duration",
+      "$value": "140ms"
+    },
+    "base": {
+      "$type": "duration",
+      "$value": "220ms"
+    },
+    "slow": {
+      "$type": "duration",
+      "$value": "360ms"
+    }
+  }
+}
